@@ -1,0 +1,30 @@
+ALGORITHM Checkpoint
+VAR
+    char : character ;
+    len , words, vowels : integer
+BEGIN
+    len <- 0
+    words <- 1
+    vowels <- 0
+
+    Read(char)
+
+    WHILE (char <> '.') DO
+        len ← len + 1
+
+        IF (char = ' ') THEN
+            words <- words + 1
+        END_IF
+
+        IF (char IN ['a','e','i','o','u','A','E','I','O','U']) THEN
+            vowels <- vowels + 1
+        END_IF
+
+        Read(char)
+    END_WHILE
+
+    Write("Length = ", len)
+    Write("Words = ", words)
+    Write("Vowels = ", vowels)
+END
+ 
